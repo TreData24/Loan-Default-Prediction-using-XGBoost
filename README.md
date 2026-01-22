@@ -1,6 +1,9 @@
 # Loan-Default-Prediction-using-XGBoost
 This project analyzes Lending Club data (2007–2018) to predict personal loan defaults. Features include credit score, income, interest rate, DTI, and loan purpose. Implements feature engineering, class imbalance handling, and hyperparameter tuning for a robust classification model.
 
+## Original Google Colab Link:
+https://colab.research.google.com/drive/1el1RhD_k1zUBsr71EOBiwEUUfBPXHHBc?usp=sharing
+
 ## Overview
 This project analyzes **Lending Club loan data (2007–2018)** to predict whether a borrower will **default on a personal loan**. It uses **machine learning classification techniques** with a focus on **XGBoost**, feature engineering, and handling class imbalance.
 
